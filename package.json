@@ -1,5 +1,5 @@
 {
-  "name": "ai-type-checker",
+  "name": "ai-checker",
   "version": "1.0.0",
   "description": "AI-powered type checking library for runtime validation",
   "main": "dist/index.js",

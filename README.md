@@ -15,7 +15,7 @@ An intelligent npm library that uses AI to perform runtime type checking and val
 ## Installation
 
 ```bash
-npm install ai-type-checker
+npm install ai-checker
 ```
 
 ## Setup
@@ -35,7 +35,7 @@ OPENAI_API_KEY=your-api-key-here
 ## Quick Start
 
 ```typescript
-import { isEmail, isURL, isPhoneNumber } from 'ai-type-checker';
+import { isEmail, isURL, isPhoneNumber } from 'ai-checker';
 
 // Validate email
 const validEmail = await isEmail('john@example.com');
@@ -123,7 +123,7 @@ await isJSON({ key: 'value' }); // true
 Custom validation with type definitions.
 
 ```typescript
-import { matchesPattern } from 'ai-type-checker';
+import { matchesPattern } from 'ai-checker';
 
 const isValid = await matchesPattern(
   { x: 10, y: 20 },
@@ -141,7 +141,7 @@ const isValid = await matchesPattern(
 All validators accept an optional configuration object:
 
 ```typescript
-import { isEmail } from 'ai-type-checker';
+import { isEmail } from 'ai-checker';
 
 const config = {
   apiKey: 'your-api-key',      // OpenAI API key (default: env var)
@@ -171,7 +171,7 @@ interface TypeDefinition {
 ### Basic Validation
 
 ```typescript
-import { isEmail, isURL, isPhoneNumber } from 'ai-type-checker';
+import { isEmail, isURL, isPhoneNumber } from 'ai-checker';
 
 // Email validation
 if (await isEmail(userInput)) {
@@ -192,7 +192,7 @@ if (await isPhoneNumber(phoneNumber)) {
 ### Custom Pattern Validation
 
 ```typescript
-import { matchesPattern } from 'ai-type-checker';
+import { matchesPattern } from 'ai-checker';
 
 // Validate API response structure
 const apiResponse = {
@@ -212,7 +212,7 @@ console.log(isValid); // true or false
 ### With Custom Configuration
 
 ```typescript
-import { isEmail } from 'ai-type-checker';
+import { isEmail } from 'ai-checker';
 
 const config = {
   apiKey: process.env.CUSTOM_OPENAI_KEY,
@@ -244,7 +244,7 @@ try {
 Full TypeScript support with strict typing and no `any` types:
 
 ```typescript
-import { isEmail, matchesPattern, TypeDefinition } from 'ai-type-checker';
+import { isEmail, matchesPattern, TypeDefinition } from 'ai-checker';
 
 // All validators are fully typed
 const result: boolean = await isEmail('test@example.com');
