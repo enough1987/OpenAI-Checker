@@ -1,0 +1,42 @@
+{
+  "name": "ai-type-checker",
+  "version": "1.0.0",
+  "description": "AI-powered type checking library for runtime validation",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint . --ext .ts",
+    "lint:fix": "eslint . --ext .ts --fix",
+    "typecheck": "tsc --project tsconfig.dev.json --noEmit",
+    "prepublishOnly": "npm run build",
+    "example:common": "ts-node examples/common-checkers.ts",
+    "example:custom": "ts-node examples/custom-checker.ts"
+  },
+  "keywords": [
+    "ai",
+    "type-checker",
+    "validation",
+    "typescript",
+    "runtime-types"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.56.0",
+    "@typescript-eslint/parser": "^8.56.0",
+    "eslint": "^10.0.1",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.0.0",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "openai": "^4.104.0"
+  }
+}
